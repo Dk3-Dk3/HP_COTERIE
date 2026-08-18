@@ -1,0 +1,11 @@
+[project]
+name = "hp_coterie"
+version = "1.0.0"
+description = "Mon application HP Coterie"
+dependencies = [
+    "flet"
+]
+
+[tool.flet]
+product = "HP Coterie"
+org = "com.hpcoterie"
